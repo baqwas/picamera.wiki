@@ -80,6 +80,57 @@ There may occur a need to have some consistency for all images across a specific
 
 This process may require iteration since the hardware characteristics of the camera may differ.
 
+#### ISO
+
+The ISO value for PiCamera v2 ranges from 100 to 1600. Values greater than 800 can be estimated internally when `exposure_mode` is set to _sports_ and `iso` is set to 0.
+
+#### shutter speed
+
+The shutter speed is specified in microseconds. If the value is zero then the camera auto exposure process calculates the working shutter speed value.
+
+#### exposure mode
+
+The exposure mode settings are:
+
+- off
+- auto
+- night
+- nightpreview
+- backlight
+- spotlight
+- sports
+- snow
+- beach
+- verylong
+- fixedfps
+- antishak
+- fireworks
+
+#### auto white balance mode
+
+The auto white balance mode settings are:
+
+- off
+- auto
+- sunlight
+- cloudy
+- shade
+- tungsten
+- fluorescent
+- incandescent
+- flash
+- horizon
+
+The command line options for **CaptureConsistentImages** are (with default values in parentheses):
+
+- -d, --delay (2)
+- -i, --iso (100)
+- -h, --help
+- -h1, --horz (1024)
+- -o, --ofile ("../images/CaptureConsistentImages.png")
+- -s, --shots (10)
+- -v, --vert (768)
+
 6. Capturing time-lapse sequences
 
 7. Capturing in low light
