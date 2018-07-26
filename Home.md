@@ -123,4 +123,4 @@ The capture format must be specified as a string for a [MIME](https://en.wikiped
 # References
 - PiCamera release 1.13, Dave Jones https://picamera.readthedocs.io/en/release-1.13/index.html
 
-[IoTlogo](../images/IoTlogo.png)
+[IoTlogo](https://github.com/baqwas/picamera/images/IoTlogo.png)
