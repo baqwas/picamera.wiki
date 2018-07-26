@@ -56,7 +56,18 @@ The capture format must be specified as a string for a [MIME](https://en.wikiped
 
 3. Capturing to a PIL Image
 
+The `seek` method has the following parameters:
+
+- offset: given byte offset
+- whence: int, optional, =0 for start (_default_), =1 for current, =2 for end
+
+The Python Imaging Library ([PIL](http://effbot.org/imagingbook/)) object has an `open` method that processes the image header but operates on the image object using a lazy operation that requires an explicit setting of the `seek` method.
+
 4. Capturing resized images
+
+Many image processing applications may perform more efficiently at a resolution that is different than the camera setting. The resize parameter in the `capture` method provides a simple way to accomplish this by leveraging the camera's hardware than the more compute intensive methods of the image processing libraries.
+
+The resize data is passed as a tuple - (width, height). If resize is specified, or _use_video_port_ is **True**, then Exif metadata cannot be included in JPEG output owing to a current firmware limitation.
 
 5. Capturing consistent images
 
