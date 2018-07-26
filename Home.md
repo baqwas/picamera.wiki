@@ -31,6 +31,29 @@ This example is a basic use of the `capture` method in the PiCamera classs. The 
 
 2. Capturing to a stream
 
+### Binary I/O
+
+The binary input/ouput method, `BytesIO()`, instantiates a buffer memory to retain bytes without encoding, decoding or translation. This representation is usefull for non-textual data. The optional parameter to the constructor method can be a buffer stream.
+
+### Start preview
+
+This method displays the preview overlay with a rendering instance based the parameter options. The complementary method, `stop_preview(), stops the rendering. This pair of methdos can be used throughout the lifetime of the corresponding active PiCamera object. All camera properties are accessbile during the preview mode of oepration.
+
+### Capture
+
+The capture format must be specified as a string for a [MIME](https://en.wikipedia.org/wiki/MIME)-type or one of the following standards:
+
+- [JPEG](https://en.wikipedia.org/wiki/JPEG)
+- [PNG](https://www.w3.org/TR/PNG-Structure.html)
+- [GIF](https://en.wikipedia.org/wiki/GIF)
+- [BMP](https://en.wikipedia.org/wiki/BMP_file_format)
+- [YUV](https://www.fourcc.org/yuv.php)
+- [RGB[(https://en.wikipedia.org/wiki/SRGB)
+- [RBGA](https://en.wikipedia.org/wiki/RGBA_color_space)
+- [BGR](https://en.wikipedia.org/wiki/BGR)
+- [BGRA](https://en.wikipedia.org/wiki/RGBA_color_space###)
+- RAW - deprecated, _may not_ be supported in future releases
+
 3. Capturing to a PIL Image
 
 4. Capturing resized images
