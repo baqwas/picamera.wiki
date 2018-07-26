@@ -71,6 +71,15 @@ The resize data is passed as a tuple - (width, height). If resize is specified, 
 
 5. Capturing consistent images
 
+There may occur a need to have some consistency for all images across a specific series of shots. This consistency is reflected in brightness, contrast and color of the images. The key parameters towards capturing consistent images are:
+
+- shutter speed: exposure time set through `shutter_speed`
+- shooting speed: [ISO](https://digital-photography-school.com/iso-settings/)
+- exposure gain: set `exposure_mode` to off and use pragmatic values for either `analog_gain` or `digital_gain`
+- white balance: set `awb_mode` to off and tweak values for `awb_gains`
+
+This process may require iteration since the hardware characteristics of the camera may differ.
+
 6. Capturing time-lapse sequences
 
 7. Capturing in low light
